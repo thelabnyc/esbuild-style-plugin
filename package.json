@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
-    "@thelabnyc/standards": "0.6.1",
+    "@thelabnyc/standards": "0.7.1",
     "@thelabnyc/typed-scss-modules": "9.0.1",
     "@tsconfig/node26": "26.0.2",
     "@types/glob": "9.0.0",
